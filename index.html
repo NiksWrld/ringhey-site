@@ -4,6 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow">
+<script>
+try {
+  if (sessionStorage.getItem("ringhey-site-unlocked") === "1") {
+    document.documentElement.classList.add("unlocked");
+  }
+} catch (e) {}
+</script>
+<style>
+  html:not(.unlocked) { overflow: hidden; }
+  html:not(.unlocked) body > *:not(#site-gate) { display: none !important; }
+  html.unlocked #site-gate { display: none !important; }
+</style>
+<link rel="stylesheet" href="/gate.css?v=gate1">
+
 <title>Ringhey — Custom AI voice agents for your business</title>
 <meta name="description" content="Ringhey builds custom AI voice agents that answer calls and website visitors 24/7, with a client portal for calls, transcripts and usage.">
 <meta property="og:title" content="Ringhey — Custom AI voice agents">
@@ -17,7 +32,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:ital,wght@0,400..700;1,400..700&display=swap">
-<link rel="stylesheet" href="styles.css?v=novw1">
+<link rel="stylesheet" href="styles.css?v=gate1">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -145,18 +160,10 @@
       <div class="section-head">
         <p class="eyebrow">Live demo</p>
         <h2 id="demo-title">Talk to our voice agent</h2>
-        <p>Try a live voice agent. The Ringhey tab is our own customer-service agent — ask about packages, the client portal, or whether this would fit your business. Hair salon and Electrician are German demos of ready-made templates, the kind we use on the Solo plan. Allow microphone access when asked.</p>
+        <p>Try a live voice agent. Ask about packages, the client portal, or whether this would fit your business. Allow microphone access when asked.</p>
       </div>
 
-      <div class="demo-tabs-wrap">
-        <div class="demo-tabs" id="demo-tabs" role="tablist" aria-label="Demo agents">
-          <button type="button" class="demo-tab" role="tab" id="tab-agent-ringhey" data-agent="ringhey" aria-selected="true" aria-controls="call-widget" tabindex="0">Ringhey</button>
-          <button type="button" class="demo-tab" role="tab" id="tab-agent-salon" data-agent="salon" aria-selected="false" aria-controls="call-widget" tabindex="-1">Hair salon</button>
-          <button type="button" class="demo-tab" role="tab" id="tab-agent-electrician" data-agent="electrician" aria-selected="false" aria-controls="call-widget" tabindex="-1">Electrician</button>
-        </div>
-      </div>
-
-      <div class="call-widget" id="call-widget" data-state="idle" role="tabpanel" aria-labelledby="tab-agent-ringhey">
+      <div class="call-widget" id="call-widget" data-state="idle">
         <div class="agent-card">
           <div class="agent-avatar" aria-hidden="true">
             <span class="avatar-glow"></span>
@@ -639,7 +646,7 @@
   }
 </script>
 
-<script src="/lightbox.js?v=novw1" defer></script>
-<script type="module" src="agent.js?v=novw1"></script>
+<script src="/lightbox.js?v=gate1" defer></script>
+<script src="/gate.js?v=gate1" defer></script>
 </body>
 </html>

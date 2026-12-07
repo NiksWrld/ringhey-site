@@ -1,0 +1,114 @@
+html:not(.unlocked) {
+  overflow: hidden;
+}
+html:not(.unlocked) body > *:not(#site-gate) {
+  display: none !important;
+}
+html.unlocked #site-gate {
+  display: none !important;
+}
+
+#site-gate {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #09090b;
+  padding: 1.5rem;
+  font-family: "Instrument Sans", "Inter", "Segoe UI", system-ui, sans-serif;
+  color: #f4f4f5;
+}
+
+.site-gate-card {
+  width: min(26rem, 100%);
+  background: #121215;
+  border: 1px solid color-mix(in srgb, #2BE0B9 35%, rgba(255, 255, 255, 0.08));
+  border-radius: 1.25rem;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.45);
+  padding: 2rem 1.75rem 1.75rem;
+  text-align: center;
+}
+
+.site-gate-logo {
+  display: inline-block;
+  margin: 0 auto 1.15rem;
+}
+
+.site-gate-logo img {
+  display: block;
+  margin: 0 auto;
+  max-inline-size: 150px;
+  height: auto;
+}
+
+#site-gate h1 {
+  margin: 0 0 0.45rem;
+  font-size: 1.35rem;
+  letter-spacing: -0.03em;
+  line-height: 1.25;
+  font-weight: 700;
+}
+
+#site-gate p {
+  margin: 0;
+  color: #a1a1aa;
+  line-height: 1.5;
+}
+
+#site-gate-form {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.65rem;
+  margin-top: 1.25rem;
+  text-align: left;
+}
+
+#site-gate-form label {
+  font-size: 0.9rem;
+  color: #a1a1aa;
+}
+
+#site-gate-password {
+  width: 100%;
+  box-sizing: border-box;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  font: inherit;
+  font-size: 1rem;
+  color: #f4f4f5;
+  background: #18181c;
+}
+
+#site-gate-password:focus {
+  outline: 2px solid #2BE0B9;
+  outline-offset: 1px;
+}
+
+#site-gate-error {
+  color: #fca5a5;
+  font-size: 0.9rem;
+  margin: 0;
+  min-height: 1.2em;
+}
+
+#site-gate-form button {
+  margin-top: 0.35rem;
+  align-self: center;
+  appearance: none;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.75rem 1.6rem;
+  font: inherit;
+  font-weight: 650;
+  color: #04332E;
+  background: #2BE0B9;
+  cursor: pointer;
+}
+
+#site-gate-form button:hover {
+  background: #33F5C8;
+}

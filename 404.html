@@ -4,12 +4,27 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="color-scheme" content="dark">
+<meta name="robots" content="noindex,nofollow">
+<script>
+try {
+  if (sessionStorage.getItem("ringhey-site-unlocked") === "1") {
+    document.documentElement.classList.add("unlocked");
+  }
+} catch (e) {}
+</script>
+<style>
+  html:not(.unlocked) { overflow: hidden; }
+  html:not(.unlocked) body > *:not(#site-gate) { display: none !important; }
+  html.unlocked #site-gate { display: none !important; }
+</style>
+<link rel="stylesheet" href="/gate.css?v=gate1">
+
 <title>Page not found — Ringhey</title>
 <link rel="icon" href="favicon.ico" sizes="32x32">
 <link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
 <link rel="icon" href="favicon-512.png" type="image/png" sizes="512x512">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="styles.css?v=gate1">
 </head>
 <body>
 <header class="site-header">
@@ -27,5 +42,6 @@
   <p>That page doesn’t exist. Head back to the homepage to listen to the demo or book a call.</p>
   <p><a class="btn btn-primary" href="index.html">Back to Ringhey</a></p>
 </main>
+<script src="/gate.js?v=gate1" defer></script>
 </body>
 </html>
